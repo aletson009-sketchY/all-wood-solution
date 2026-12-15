@@ -352,11 +352,11 @@ function quote() {
 function industryPage(i) {
   const body = pageHero({ eyebrow: 'Who we supply', crumb: i.name, h1: i.h1, lead: i.lead }) + `
 <section><div class="wrap">
-  <div class="section-head"><span class="eyebrow">Why buyers choose us</span><h2>What we bring to ${i.name.toLowerCase()}</h2></div>
+  <div class="section-head"><span class="eyebrow">Why buyers choose us</span><h2>What we bring to ${i.name.toLowerCase().replace('rv ', 'RV ')}</h2></div>
   <ul class="checks light grid-2">${i.needs.map(([t, d]) => `<li><span class="tick">✓</span><div><strong>${t}</strong><span class="d">${d}</span></div></li>`).join('')}</ul>
 </div></section>
 <section class="alt"><div class="wrap">
-  <div class="section-head"><span class="eyebrow">Recommended</span><h2>Products for ${i.name.toLowerCase()}</h2></div>
+  <div class="section-head"><span class="eyebrow">Recommended</span><h2>Products for ${i.name.toLowerCase().replace('rv ', 'RV ')}</h2></div>
   <div class="grid">${i.products.map((id) => productCard(productById(id))).join('')}</div>
 </div></section>
 <section><div class="wrap">
