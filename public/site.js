@@ -41,7 +41,7 @@
       .then(function (res) {
         if (!res.ok) throw new Error(res.body.error || 'Something went wrong.');
         form.reset();
-        status.textContent = 'Thanks! Your request was sent to Bobby and Ashley. We will get back to you soon. Need it faster? Call (256) 303-4319.';
+        status.textContent = 'Thanks! We received your request and will get back to you soon. Need it faster? Call (256) 303-4319.';
         status.className = 'form-status ok full';
       })
       .catch(function (err) {
